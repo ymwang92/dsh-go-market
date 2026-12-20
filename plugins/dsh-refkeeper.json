@@ -1,0 +1,17 @@
+{
+  "name": "dsh-refkeeper",
+  "version": "0.2.2",
+  "title": {
+    "zh": "文献引用核验与导出",
+    "en": "Reference verification and export"
+  },
+  "summary": {
+    "zh": "收集对话里引用过的文献，到六个学术注册表核对元数据并补全条目；导出 GB/T 7714、APA 7、IEEE 参考文献表与 LaTeX/Word 引用宏，也可作为独立 MCP server 使用",
+    "en": "Collects the references a conversation cited, verifies them against six scholarly registries, and exports GB/T 7714, APA 7 and IEEE reference lists plus LaTeX/Word citation macros; also runs as a standalone MCP server"
+  },
+  "category": "productivity",
+  "screenshots": [
+    "https://raw.githubusercontent.com/ymwang92/dsh-refkeeper/main/docs/images/panel.png",
+    "https://raw.githubusercontent.com/ymwang92/dsh-refkeeper/main/docs/images/composer.png"
+  ]
+}
